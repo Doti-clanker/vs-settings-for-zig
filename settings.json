@@ -1,0 +1,14 @@
+{
+    "files.autoSave": "afterDelay",
+    "zig.zls.enabled": "on",
+    "git.autofetch": true,
+    "editor.aiStats.enabled": true,
+    "chat.disableAIFeatures": true,
+    "workbench.sideBar.location": "right",
+    "workbench.activityBar.location": "top",
+    "editor.wordWrap": "on",
+    "editor.fontSize": 14.45,
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.cursorBlinking": "expand",
+    "breadcrumbs.enabled": false
+}
